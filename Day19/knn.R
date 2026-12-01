@@ -157,7 +157,45 @@ pt.10[ nt.10 > 1,]
 
 # How might we handle/resolve the tie?
 
+# Need to do this programmatically to handle any tie.
+
 # Can't use the testLabel.
+
+
+df.10 = data.frame(predict = predict.10, actual = testLabels, tie = nt.10 > 1)
+df.10$k = 10
+df.10$distance = "euclidean"
+
+df.10[df.10$tie, ]
+
+df.10[df.10$tie, "predict"] = "#"
+
+# So actually getting it wrong. But that was the rule we came up with for a tie.
+
+table(df.10$predict, df.10$actual)
+
+table(df.10$predict == df.10$actual)
+
+
+
+# Same for k = 5
+
+df.5 = data.frame(predict = predict, actual = testLabels, tie = nt > 1)
+df.5$k = 5
+df.5$distance = "euclidean"
+
+df.k = rbind(df.5, df.10)
+
+o = tapply(df.k, df.k$k, function(x) table(x$predict == x$actual))
+o2 = do.call(rbind, o)
+
+o2[,2]/rowSums(o2)
+
+
+# This is for 2 possible values of k
+# What about k = 1, 2, 3, 4, 6, 7, 8, 9, 11, ....
+
+# Only one test set.
 
 ##########
 
@@ -167,11 +205,6 @@ pt.10[ nt.10 > 1,]
 #  c)  different measure of distance, e.g., manhattan
 
 
-
-
-
-
-stop()
 
 
 #########################
