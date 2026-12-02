@@ -174,3 +174,9 @@ This is the repository for Duncan Temple Lang's Fall 2026 STA141A  course.
     + [2-D classification example - run R code](Day18/knnCircle.R)      
     + [Cross Validation](Day18/CrossValidation.md)
     + [R session](Day18/Rsession), [R commands](Day18/Rcode.R), [R commands markdown](Day18/Rcode.md)  
+
+
++ [Day 19](Day19)
+    + [Manual k-nearest neighbors computations](Day19/knn.R)
+    + [Questions for completing k-NN](Day19/Questions.md)
+    + [Functions used](Day19/FunsUsed)      
