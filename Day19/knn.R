@@ -1,4 +1,5 @@
 source("../Day18/knnCircle.R")
+with(train, plot(x, y, col = rep(colors, N), pch = type))
 
 # Consider the dataset train
 data = train
@@ -25,7 +26,6 @@ idx = sample(nrow(data), 35)
 # Check no repeats/duplicates
 any(duplicated(idx))
 
-
 testLabels = data$type[idx]
 trainingLabels = data$type[ - idx ]
 
@@ -35,7 +35,6 @@ summary(trainingLabels)
 
 plot(data$x, data$y, type = "n")
 points(data[-idx, "x"], data[-idx, "y"], col = "blue", pch = as.character(data$type[ - idx ]))
-
 points(data[idx, "x"], data[idx, "y"], col = "orange", pch = as.character(data$type[ idx ]))
 
 
