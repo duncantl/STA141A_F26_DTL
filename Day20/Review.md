@@ -41,6 +41,9 @@
 + Wide and Long form.
    + Convert between the two formats.
 
++ cbind/rbind
+   + do.call()
+
 + Reading data
    + read.csv(), read.table()
       + skip
@@ -54,6 +57,7 @@
   
 + Categorical variables
     + factor(), ordered()
+    + cut()  
     + when to use, e.g.
      + ordered 
       + months to preserve the order, not alphabetically as character vector
