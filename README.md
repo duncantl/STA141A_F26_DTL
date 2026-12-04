@@ -184,4 +184,5 @@ This is the repository for Duncan Temple Lang's Fall 2026 STA141A  course.
 + [Day 20](Day20)
     + [Topics for Exam & Review](Day20/Review.md)
     + [Sample Questions](ExampleQuestions.md)
+    + [Sample Questions & Answers](Examples.md)      
         + [amount.rds](Day20/amount.rds)  (and [mkData.R](Day20/mkData.R) to create the data)
